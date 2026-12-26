@@ -18,3 +18,19 @@ Revenue grew strongly in 2025, but management said profit was not following. The
 - Wrote DAX measures for P&L, margins, year-on-year growth and month-on-month growth
 - Designed a five-page report: Cover, Profit & Loss, Executive Dashboard, Profitability Analysis and Management Insights
 - Wrote a management report with findings and recommendations
+
+## Screenshots
+- cover page
+<img width="851" height="431" alt="cover page" src="https://github.com/user-attachments/assets/9033be81-d50f-40ed-80c2-a76ba6b0c0c0" />
+
+- profit & loss statement
+x<img width="811" height="422" alt="Profit Loss Statement" src="https://github.com/user-attachments/assets/39ca36d1-8eb1-440f-a758-6f9017ce011c" />
+
+- executive dashboard
+<img width="728" height="495" alt="Executive Dashboard" src="https://github.com/user-attachments/assets/21990d41-07b0-422d-b857-f5c4efad4f42" />
+
+- profitability analysis
+<img width="863" height="385" alt="Profitability Analysis" src="https://github.com/user-attachments/assets/04d6ac34-f7e2-4733-bebf-d5d5545e4b94" />
+
+- management insight
+<img width="903" height="253" alt="Management Insight" src="https://github.com/user-attachments/assets/8d9abef2-6f31-4736-b4e6-cf1ba8eac1d3" />
