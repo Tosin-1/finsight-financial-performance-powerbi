@@ -20,7 +20,7 @@ Revenue grew strongly in 2025, but management said profit was not following. The
 - Wrote a management report with findings and recommendations
 
 ## How to explore the dashboard
-Download `finsight-financial-performance-powerbi` and open it in Power BI Desktop. All slicers, filters and visuals are interactive. The screenshots below are previews only.
+Download `https://github.com/Tosin-1/finsight-financial-performance-powerbi/tree/main` and open it in Power BI Desktop. All slicers, filters and visuals are interactive. The screenshots below are previews only.
 
 ## Management report
 The full written findings and recommendations are in [FINSIGH MANAGEMENT REPORT.pdf](https://github.com/user-attachments/files/36866833/FINSIGH.MANAGEMENT.REPORT.pdf).
